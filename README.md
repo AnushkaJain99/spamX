@@ -6,7 +6,7 @@ A Machine Learning web application that classifies messages as **Spam** or **Not
 
 ## 🔴 Live Demo
 
-👉 [Click here to use the app](https://anushkajain99-spamx-app-hv7zm4.streamlit.app/)
+👉 [LIVE LINK](https://anushkajain99-spamx-app-hv7zm4.streamlit.app/)
 
 ---
 
@@ -49,24 +49,16 @@ Users can enter any message and instantly get predictions.
 ## 📂 Project Structure
 
 SpamShield/
+
 │── app.py
+
 │── model.pkl
+
 │── vectorizer.pkl
+
 │── requirements.txt
+
 │── README.md
-
-
-## 🚀 How to Run Locally
-
-### 1. Clone the repository
-git clone https://github.com/your-username/spamX.git
-cd spamX
-
-### 2. Install dependencies
-pip install -r requirements.txt
-
-### 3. Run the app
-streamlit run app.py
 
 
 ---
