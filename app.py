@@ -6,12 +6,14 @@ import nltk
 from nltk.corpus import stopwords
 from nltk.stem.porter import PorterStemmer
 
+
+nltk.download('punkt')
+nltk.download('stopwords')
+
+
 # Initialize stemmer
 ps = PorterStemmer()
 
-# 🔥 (Run once if needed)
-# nltk.download('punkt')
-# nltk.download('stopwords')
 
 # Text preprocessing function
 def transform_text(text):
